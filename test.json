@@ -1,3 +1,6 @@
 {
-  "array" : [1,2,3]
+  "nombre": "María",
+  "edad": 28,
+  "profesion": "Diseñadora",
+  "activo": true
 }
